@@ -134,7 +134,7 @@ export function FooterSection() {
           <div className="relative flex h-[170px] items-end justify-center overflow-hidden px-4 pb-6 pt-6 sm:h-[230px] lg:h-[312px] lg:px-[20px] lg:pb-0">
             <p
               aria-hidden="true"
-              className="pointer-events-none select-none bg-gradient-to-b from-white to-transparent bg-clip-text text-center text-[22vw] font-black leading-[0.76] tracking-[-0.12em] text-transparent lg:text-[392.1px]"
+              className="pointer-events-none select-none bg-gradient-to-b from-white to-transparent bg-clip-text text-center text-[20vw] font-black leading-[0.78] tracking-[-0.03em] text-transparent lg:text-[320px]"
             >
               {siteData.brand}
             </p>

@@ -41,7 +41,7 @@ export function HeroSection() {
               <div className="flex items-start gap-8 lg:gap-0">
                 <a
                   href="#hero"
-                  className="text-[28px] font-black leading-none tracking-[-0.12em] text-white sm:text-[35.17px] lg:w-[408px]"
+                  className="text-[28px] font-black leading-none tracking-[-0.02em] text-white sm:text-[35.17px] lg:w-[408px]"
                 >
                   {siteData.brand}
                 </a>
