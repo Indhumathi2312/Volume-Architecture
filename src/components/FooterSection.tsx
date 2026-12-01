@@ -1,0 +1,144 @@
+"use client";
+
+import { useState, type FormEvent } from "react";
+import { siteData } from "@/data/site";
+import { ArrowRightIcon } from "./Icons";
+
+export function FooterSection() {
+  const [email, setEmail] = useState("");
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    if (!email.trim()) return;
+    setSubmitted(true);
+    setEmail("");
+  };
+
+  return (
+    <footer
+      id="footer"
+      className="relative w-full overflow-hidden bg-[#7A7A7A] text-white"
+    >
+      {/* Progressive backdrop blur & dark radial tint matching Figma Rectangle 9669 */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_53%_70%,rgba(26,29,12,0)_0%,rgba(26,29,12,0.22)_100%)] backdrop-blur-[34px]"
+      />
+
+      <div className="relative mx-auto max-w-[1440px] px-4 sm:px-5">
+        <div className="relative flex flex-col justify-between border-x border-white/10 pt-10 lg:h-[757px] lg:pt-[52px]">
+          <div>
+            {/* Top Studio Meta Bar */}
+            <div className="flex flex-wrap items-center justify-between gap-4 px-4 py-5 text-[16px] font-normal leading-[1.4] text-white/80 sm:px-[20px] lg:h-[62px]">
+              <span className="whitespace-nowrap lg:w-[249px]">{siteData.footer.location}</span>
+              <span className="whitespace-nowrap">{siteData.footer.copyright}</span>
+              <a
+                href={siteData.footer.phoneHref}
+                className="whitespace-nowrap transition-colors hover:text-white"
+              >
+                {siteData.footer.phone}
+              </a>
+            </div>
+
+            {/* Navigation Columns + Newsletter Card */}
+            <div className="flex flex-col border-b border-white/10 lg:flex-row lg:items-stretch">
+              {/* 3 Navigation Columns */}
+              <div className="grid flex-1 grid-cols-2 sm:grid-cols-3 lg:w-[869px]">
+                {siteData.footer.columns.map((col) => (
+                  <div
+                    key={col.title}
+                    className="flex flex-col gap-[16px] border-r border-t border-white/10 p-[20px] lg:h-[330px] lg:pb-[60px]"
+                  >
+                    <h3 className="text-[16px] font-medium leading-[1.4] text-white">
+                      {col.title}
+                    </h3>
+                    <ul className="flex flex-col gap-[16px]">
+                      {col.links.map((link) => {
+                        const isExternal = link.href.startsWith("http");
+                        return (
+                          <li key={link.label}>
+                            <a
+                              href={link.href}
+                              target={isExternal ? "_blank" : undefined}
+                              rel={isExternal ? "noreferrer" : undefined}
+                              className="text-[16px] font-normal leading-[1.4] text-white/80 transition-colors hover:text-white"
+                            >
+                              {link.label}
+                            </a>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+
+              {/* White Newsletter Card */}
+              <div className="flex flex-col justify-between gap-8 bg-white p-[24px] text-[#1A1D0C] sm:p-[30px] lg:h-[331px] lg:w-[533px] lg:gap-0">
+                <div className="flex flex-col gap-[24px]">
+                  <h3 className="text-[32px] font-light leading-[1.0] text-[#1A1D0C] lg:text-[40px]">
+                    {siteData.footer.newsletter.title}
+                  </h3>
+                  <p className="max-w-[436px] text-[16px] font-normal leading-[1.4] text-[rgba(26,29,12,0.6)]">
+                    {siteData.footer.newsletter.description}
+                  </p>
+                </div>
+
+                <div className="flex flex-col gap-[19px]">
+                  <form
+                    onSubmit={handleSubmit}
+                    className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-[16px]"
+                  >
+                    <input
+                      type="email"
+                      required
+                      value={email}
+                      onChange={(e) => {
+                        setEmail(e.target.value);
+                        if (submitted) setSubmitted(false);
+                      }}
+                      placeholder={siteData.footer.newsletter.placeholder}
+                      aria-label={siteData.footer.newsletter.placeholder}
+                      className="h-[54px] flex-1 border-b border-black/40 bg-transparent pl-[20px] pr-3 text-[16px] text-[#1A1D0C] outline-none placeholder:text-black/30 focus:border-[#1A1D0C]"
+                    />
+                    <button
+                      type="submit"
+                      className="inline-flex h-[54px] w-full shrink-0 cursor-pointer items-center justify-center gap-[10px] bg-[#1A1D0C] px-[20px] py-[16px] text-[16px] font-normal leading-[1.4] text-[#DBF264] transition-opacity hover:opacity-90 sm:w-[140px]"
+                    >
+                      <span>{siteData.footer.newsletter.submitLabel}</span>
+                      <ArrowRightIcon className="h-[14px] w-[16px]" />
+                    </button>
+                  </form>
+
+                  <p className="text-[12px] font-light italic leading-[1.4] text-black/30">
+                    {submitted
+                      ? "Thank you for subscribing to VOLUME updates."
+                      : siteData.footer.newsletter.note}
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Bottom Giant VOLUME Watermark + Email Overlay */}
+          <div className="relative flex h-[170px] items-end justify-center overflow-hidden px-4 pb-6 pt-6 sm:h-[230px] lg:h-[312px] lg:px-[20px] lg:pb-0">
+            <p
+              aria-hidden="true"
+              className="pointer-events-none select-none bg-gradient-to-b from-white to-transparent bg-clip-text text-center text-[22vw] font-black leading-[0.76] tracking-[-0.12em] text-transparent lg:text-[392.1px]"
+            >
+              {siteData.brand}
+            </p>
+
+            <a
+              href={`mailto:${siteData.footer.email}`}
+              className="relative z-10 text-center text-[28px] font-light leading-[1.0] text-white transition-colors hover:text-[#DBF264] sm:text-[44px] lg:absolute lg:bottom-[36px] lg:left-1/2 lg:-translate-x-1/2 lg:text-[64px]"
+            >
+              {siteData.footer.email}
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
