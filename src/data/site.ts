@@ -33,6 +33,7 @@ export const siteData = {
     secondaryHref: "#recent-project",
   },
   footer: {
+    backgroundImage: "/images/footer-facade.jpg",
     location: "New York, USA",
     copyright: "© 2026 VOLUME. All Rights Reserved.",
     phone: "+1 (212) 555-0198",

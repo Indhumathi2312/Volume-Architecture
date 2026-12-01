@@ -96,19 +96,20 @@ export function RecentProjectSection() {
               ))}
             </div>
 
-            {/* 3. Main Image Gallery Placeholder + Vertical Indicator Bars */}
-            <div
-              className="relative h-[320px] w-full transition-colors duration-300 lg:h-[420px] lg:w-[602px]"
-              style={{
-                backgroundColor:
-                  project.galleryTones[slideIndex] ?? "#B3B3B3",
-              }}
-            >
+            {/* 3. Main Image Gallery + Vertical Indicator Bars */}
+            <div className="relative h-[320px] w-full overflow-hidden border border-[rgba(26,29,12,0.08)] lg:h-[420px] lg:w-[602px]">
+              <Image
+                src={project.galleryImages[slideIndex] ?? project.galleryImages[0]}
+                alt={`${project.name} architectural view ${slideIndex + 1}`}
+                fill
+                sizes="(max-width: 1024px) 100vw, 602px"
+                className="object-cover transition-all duration-500"
+              />
               <div
                 aria-label="Project gallery slides"
-                className="absolute right-[16px] top-[16px] flex flex-col gap-[4px]"
+                className="absolute right-[14px] top-[14px] z-10 flex flex-col gap-[4px] bg-white/75 p-1.5 backdrop-blur-sm"
               >
-                {project.galleryTones.map((_, idx) => {
+                {project.galleryImages.map((_, idx) => {
                   const isSlideActive = idx === slideIndex;
                   return (
                     <button
@@ -119,7 +120,7 @@ export function RecentProjectSection() {
                       className={`w-[10px] cursor-pointer transition-all ${
                         isSlideActive
                           ? "h-[32px] bg-[#1A1D0C]"
-                          : "h-[10px] bg-[rgba(26,29,12,0.2)] hover:bg-[rgba(26,29,12,0.45)]"
+                          : "h-[10px] bg-[rgba(26,29,12,0.28)] hover:bg-[rgba(26,29,12,0.6)]"
                       }`}
                     />
                   );

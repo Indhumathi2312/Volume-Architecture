@@ -21,7 +21,7 @@ export function CoreValuesSection() {
             height={865}
             unoptimized
             aria-hidden="true"
-            className="pointer-events-none absolute right-0 top-0 hidden select-none opacity-[0.13] lg:block"
+            className="pointer-events-none absolute right-0 top-0 hidden select-none opacity-[0.18] lg:block"
           />
 
           {/* Top Header Area */}

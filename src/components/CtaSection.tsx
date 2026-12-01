@@ -15,7 +15,7 @@ export function CtaSection() {
             height={571}
             unoptimized
             aria-hidden="true"
-            className="pointer-events-none absolute bottom-0 left-0 hidden -scale-x-100 select-none opacity-30 lg:block"
+            className="pointer-events-none absolute bottom-0 left-0 hidden -scale-x-100 select-none opacity-35 lg:block"
           />
           <Image
             src="/svg/wireframe-cta.svg"
@@ -24,7 +24,7 @@ export function CtaSection() {
             height={571}
             unoptimized
             aria-hidden="true"
-            className="pointer-events-none absolute bottom-0 right-0 hidden select-none opacity-30 lg:block"
+            className="pointer-events-none absolute bottom-0 right-0 hidden select-none opacity-35 lg:block"
           />
 
           {/* Centered CTA Content */}

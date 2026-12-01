@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState, type FormEvent } from "react";
 import { siteData } from "@/data/site";
 import { ArrowRightIcon } from "./Icons";
@@ -18,12 +19,20 @@ export function FooterSection() {
   return (
     <footer
       id="footer"
-      className="relative w-full overflow-hidden bg-[#7A7A7A] text-white"
+      className="relative w-full overflow-hidden bg-[#1A1D0C] text-white"
     >
+      <Image
+        src={siteData.footer.backgroundImage}
+        alt=""
+        fill
+        sizes="100vw"
+        aria-hidden="true"
+        className="pointer-events-none object-cover object-center"
+      />
       {/* Progressive backdrop blur & dark radial tint matching Figma Rectangle 9669 */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_53%_70%,rgba(26,29,12,0)_0%,rgba(26,29,12,0.22)_100%)] backdrop-blur-[34px]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_53%_70%,rgba(26,29,12,0.42)_0%,rgba(26,29,12,0.72)_100%)] backdrop-blur-[18px]"
       />
 
       <div className="relative mx-auto max-w-[1440px] px-4 sm:px-5">

@@ -8,8 +8,8 @@ export const aboutData = {
   eyebrowItalic: "THE STUDIO",
   headline:
     "We believe great architecture emerges from a deep understanding of people, place, and purpose.",
-  primaryPlaceholderTone: "#7A7A7A",
-  secondaryPlaceholderTone: "#949494",
+  primaryImage: "/images/about-atrium.jpg",
+  secondaryImage: "/images/about-material.jpg",
   stats: [
     { value: "40+", label: "Design Awards" },
     { value: "18", label: "Countries" },

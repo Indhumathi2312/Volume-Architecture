@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import { heroData } from "@/data/hero";
 import { siteData } from "@/data/site";
@@ -16,13 +17,20 @@ export function HeroSection() {
   return (
     <section
       id="hero"
-      className="relative w-full overflow-hidden text-white"
-      style={{ backgroundColor: heroData.backgroundTone }}
+      className="relative w-full overflow-hidden bg-[#1A1D0C] text-white"
     >
-      {/* Subtle full-bleed atmospheric architectural placeholder backdrop */}
+      {/* Full-bleed architectural hero photography + editorial contrast scrim */}
+      <Image
+        src={heroData.backgroundImage}
+        alt="VOLUME contemporary architectural residence at twilight"
+        fill
+        priority
+        sizes="100vw"
+        className="pointer-events-none object-cover object-center"
+      />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_70%_25%,rgba(255,255,255,0.08),transparent_55%),linear-gradient(180deg,rgba(0,0,0,0.06)_0%,rgba(0,0,0,0.14)_100%)]"
+        className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(18,20,10,0.48)_0%,rgba(18,20,10,0.34)_48%,rgba(18,20,10,0.58)_100%)]"
       />
 
       <div className="relative mx-auto max-w-[1440px] px-4 sm:px-5">
@@ -165,18 +173,30 @@ export function HeroSection() {
                     type="button"
                     onClick={() => setActiveIndex(idx)}
                     aria-label={`Preview ${item.title}`}
-                    className="h-[75px] w-[75px] shrink-0 cursor-pointer transition-transform hover:scale-[1.03]"
-                    style={{ backgroundColor: item.placeholderTone }}
-                  />
+                    className="group relative h-[75px] w-[75px] shrink-0 cursor-pointer overflow-hidden border border-white/20 transition-transform hover:scale-[1.03]"
+                  >
+                    <Image
+                      src={item.image}
+                      alt={item.title}
+                      fill
+                      sizes="75px"
+                      className="object-cover transition-transform duration-300 group-hover:scale-110"
+                    />
+                  </button>
                 );
               })}
 
               {/* Expanded Featured Project Card */}
               <div className="flex w-full max-w-[397px] flex-col gap-[16px]">
-                <div
-                  className="h-[242px] w-full transition-colors duration-300"
-                  style={{ backgroundColor: activeItem.placeholderTone }}
-                />
+                <div className="relative h-[242px] w-full overflow-hidden border border-white/15">
+                  <Image
+                    src={activeItem.image}
+                    alt={activeItem.title}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 397px"
+                    className="object-cover transition-transform duration-500"
+                  />
+                </div>
 
                 <div className="flex flex-col gap-[7px]">
                   <a
@@ -200,9 +220,16 @@ export function HeroSection() {
                     type="button"
                     onClick={() => setActiveIndex(idx)}
                     aria-label={`Preview ${item.title}`}
-                    className="h-[75px] w-[75px] shrink-0 cursor-pointer transition-transform hover:scale-[1.03]"
-                    style={{ backgroundColor: item.placeholderTone }}
-                  />
+                    className="group relative h-[75px] w-[75px] shrink-0 cursor-pointer overflow-hidden border border-white/20 transition-transform hover:scale-[1.03]"
+                  >
+                    <Image
+                      src={item.image}
+                      alt={item.title}
+                      fill
+                      sizes="75px"
+                      className="object-cover transition-transform duration-300 group-hover:scale-110"
+                    />
+                  </button>
                 );
               })}
             </div>

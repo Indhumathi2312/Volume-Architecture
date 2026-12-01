@@ -7,7 +7,7 @@ export interface ProjectItem {
   number: string;
   name: string;
   specs: ProjectSpecRow[];
-  galleryTones: string[];
+  galleryImages: string[];
   defaultSlideIndex: number;
 }
 
@@ -33,7 +33,13 @@ export const projectsData = {
         { label: "Built Area", value: "2,420 sq ft" },
         { label: "Construction Period", value: "16 Months" },
       ],
-      galleryTones: ["#949494", "#7A7A7A", "#B3B3B3", "#949494", "#7A7A7A"],
+      galleryImages: [
+        "/images/project-horizon.jpg",
+        "/images/project-pavilion.jpg",
+        "/images/service-interior-1.jpg",
+        "/images/service-interior-3.jpg",
+        "/images/about-atrium.jpg",
+      ],
       defaultSlideIndex: 1,
     },
     {
@@ -47,7 +53,13 @@ export const projectsData = {
         { label: "Built Area", value: "1,850 sq ft" },
         { label: "Construction Period", value: "14 Months" },
       ],
-      galleryTones: ["#949494", "#B3B3B3", "#7A7A7A", "#949494", "#B3B3B3"],
+      galleryImages: [
+        "/images/service-interior-1.jpg",
+        "/images/project-obsidian.jpg",
+        "/images/service-interior-2.jpg",
+        "/images/service-interior-3.jpg",
+        "/images/hero-architecture.jpg",
+      ],
       defaultSlideIndex: 1,
     },
     {
@@ -61,7 +73,13 @@ export const projectsData = {
         { label: "Built Area", value: "5,100 sq ft" },
         { label: "Construction Period", value: "18 Months" },
       ],
-      galleryTones: ["#7A7A7A", "#949494", "#B3B3B3", "#7A7A7A", "#949494"],
+      galleryImages: [
+        "/images/about-atrium.jpg",
+        "/images/project-pavilion.jpg",
+        "/images/about-material.jpg",
+        "/images/hero-architecture.jpg",
+        "/images/service-interior-2.jpg",
+      ],
       defaultSlideIndex: 1,
     },
     {
@@ -75,7 +93,13 @@ export const projectsData = {
         { label: "Built Area", value: "9,600 sq ft" },
         { label: "Construction Period", value: "22 Months" },
       ],
-      galleryTones: ["#B3B3B3", "#7A7A7A", "#949494", "#B3B3B3", "#7A7A7A"],
+      galleryImages: [
+        "/images/footer-facade.jpg",
+        "/images/hero-architecture.jpg",
+        "/images/service-interior-2.jpg",
+        "/images/about-material.jpg",
+        "/images/project-horizon.jpg",
+      ],
       defaultSlideIndex: 1,
     },
   ] satisfies ProjectItem[],

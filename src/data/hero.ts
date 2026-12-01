@@ -2,13 +2,12 @@ export interface HeroShowcaseItem {
   id: string;
   title: string;
   description: string;
-  placeholderTone: string;
+  image: string;
   href: string;
-  image?: string;
 }
 
 export const heroData = {
-  backgroundTone: "#949494",
+  backgroundImage: "/images/hero-architecture.jpg",
   headlineLead: "Shaping Modern Living ",
   headlineItalic: "Through Architecture",
   description:
@@ -28,7 +27,7 @@ export const heroData = {
       title: "Mercer Loft",
       description:
         "Minimalist urban residence sculpted around natural daylight.",
-      placeholderTone: "#B3B3B3",
+      image: "/images/service-interior-1.jpg",
       href: "#recent-project",
     },
     {
@@ -36,7 +35,7 @@ export const heroData = {
       title: "Horizon Hotel",
       description:
         "Contemporary coastal retreat designed around panoramic views.",
-      placeholderTone: "#7A7A7A",
+      image: "/images/project-horizon.jpg",
       href: "#recent-project",
     },
     {
@@ -44,7 +43,7 @@ export const heroData = {
       title: "Aether Pavilion",
       description:
         "Timber and limestone cultural pavilion framed by terraced gardens.",
-      placeholderTone: "#949494",
+      image: "/images/project-pavilion.jpg",
       href: "#recent-project",
     },
     {
@@ -52,7 +51,7 @@ export const heroData = {
       title: "Vesper Tower",
       description:
         "Mixed-use urban landmark balancing structure and transparency.",
-      placeholderTone: "#B3B3B3",
+      image: "/images/footer-facade.jpg",
       href: "#recent-project",
     },
   ] satisfies HeroShowcaseItem[],

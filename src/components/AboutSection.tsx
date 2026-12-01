@@ -20,18 +20,26 @@ export function AboutSection() {
               </h2>
             </div>
 
-            {/* Middle Visual Placeholders */}
+            {/* Middle Visual Photography */}
             <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-end lg:absolute lg:left-[20px] lg:top-[305px]">
-              <div
-                aria-label="Studio architecture showcase"
-                className="h-[420px] w-full sm:h-[696px] sm:w-[480px]"
-                style={{ backgroundColor: aboutData.primaryPlaceholderTone }}
-              />
-              <div
-                aria-label="Studio detail showcase"
-                className="h-[190px] w-[190px] shrink-0"
-                style={{ backgroundColor: aboutData.secondaryPlaceholderTone }}
-              />
+              <div className="relative h-[420px] w-full overflow-hidden border border-[rgba(26,29,12,0.08)] sm:h-[696px] sm:w-[480px]">
+                <Image
+                  src={aboutData.primaryImage}
+                  alt="VOLUME architectural studio concrete and travertine atrium"
+                  fill
+                  sizes="(max-width: 640px) 100vw, 480px"
+                  className="object-cover"
+                />
+              </div>
+              <div className="relative h-[190px] w-[190px] shrink-0 overflow-hidden border border-[rgba(26,29,12,0.08)]">
+                <Image
+                  src={aboutData.secondaryImage}
+                  alt="Fluted stone and smoked oak architectural material detail"
+                  fill
+                  sizes="190px"
+                  className="object-cover"
+                />
+              </div>
             </div>
 
             {/* Vertical VOLUME Watermark Mark */}

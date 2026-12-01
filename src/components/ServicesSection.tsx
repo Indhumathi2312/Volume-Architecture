@@ -20,7 +20,7 @@ export function ServicesSection() {
             height={571}
             unoptimized
             aria-hidden="true"
-            className="pointer-events-none absolute right-0 top-[70px] hidden select-none opacity-20 lg:block"
+            className="pointer-events-none absolute right-0 top-[70px] hidden select-none opacity-25 lg:block"
           />
           <Image
             src="/svg/wireframe-cta.svg"
@@ -29,7 +29,7 @@ export function ServicesSection() {
             height={571}
             unoptimized
             aria-hidden="true"
-            className="pointer-events-none absolute bottom-0 left-0 hidden -scale-x-100 select-none opacity-20 lg:block"
+            className="pointer-events-none absolute bottom-0 left-0 hidden -scale-x-100 select-none opacity-25 lg:block"
           />
 
           <div className="relative z-10 flex flex-col gap-16 lg:gap-[100px]">
@@ -87,15 +87,21 @@ export function ServicesSection() {
                     </button>
 
                     <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-center">
-                      {/* 3 Service Image Placeholders */}
+                      {/* 3 Service Image Gallery */}
                       <div className="grid grid-cols-1 gap-[20px] sm:grid-cols-3 lg:w-[856px]">
-                        {service.galleryTones.map((tone, idx) => (
+                        {service.galleryImages.map((imgSrc, idx) => (
                           <div
                             key={`${service.number}-img-${idx}`}
-                            aria-label={`${service.title} visual ${idx + 1}`}
-                            className="h-[220px] w-full transition-colors duration-300 lg:h-[262px]"
-                            style={{ backgroundColor: tone }}
-                          />
+                            className="group relative h-[220px] w-full overflow-hidden border border-[rgba(26,29,12,0.08)] lg:h-[262px]"
+                          >
+                            <Image
+                              src={imgSrc}
+                              alt={`${service.title} visual ${idx + 1}`}
+                              fill
+                              sizes="(max-width: 640px) 100vw, 272px"
+                              className="object-cover transition-transform duration-500 group-hover:scale-105"
+                            />
+                          </div>
                         ))}
                       </div>
 
