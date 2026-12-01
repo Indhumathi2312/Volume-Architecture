@@ -129,7 +129,7 @@ export function HeroSection() {
             {/* Left Copy & CTAs */}
             <div className="flex flex-col justify-between gap-12 lg:w-[807px] lg:pb-[40px] lg:pl-[20px] lg:pt-[54px]">
               <div className="flex flex-col gap-8 lg:gap-[48px]">
-                <h1 className="max-w-[787px] text-[48px] font-light leading-[1.0] text-white sm:text-[72px] lg:text-[107px]">
+                <h1 className="max-w-[787px] text-[40px] font-light leading-[1.0] text-white sm:text-[72px] lg:text-[107px]">
                   {heroData.headlineLead}
                   <em className="font-light italic">{heroData.headlineItalic}</em>
                 </h1>

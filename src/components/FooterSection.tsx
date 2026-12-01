@@ -39,9 +39,9 @@ export function FooterSection() {
         <div className="relative flex flex-col justify-between border-x border-white/10 pt-10 lg:h-[757px] lg:pt-[52px]">
           <div>
             {/* Top Studio Meta Bar */}
-            <div className="flex flex-wrap items-center justify-between gap-4 px-4 py-5 text-[16px] font-normal leading-[1.4] text-white/80 sm:px-[20px] lg:h-[62px]">
-              <span className="whitespace-nowrap lg:w-[249px]">{siteData.footer.location}</span>
-              <span className="whitespace-nowrap">{siteData.footer.copyright}</span>
+            <div className="flex flex-wrap items-center justify-between gap-4 px-4 py-5 text-[15px] font-normal leading-[1.4] text-white/80 sm:px-[20px] sm:text-[16px] lg:h-[62px]">
+              <span className="sm:whitespace-nowrap lg:w-[249px]">{siteData.footer.location}</span>
+              <span className="sm:whitespace-nowrap">{siteData.footer.copyright}</span>
               <a
                 href={siteData.footer.phoneHref}
                 className="whitespace-nowrap transition-colors hover:text-white"
@@ -54,15 +54,23 @@ export function FooterSection() {
             <div className="flex flex-col border-b border-white/10 lg:flex-row lg:items-stretch">
               {/* 3 Navigation Columns */}
               <div className="grid flex-1 grid-cols-2 sm:grid-cols-3 lg:w-[869px]">
-                {siteData.footer.columns.map((col) => (
+                {siteData.footer.columns.map((col, idx) => (
                   <div
                     key={col.title}
-                    className="flex flex-col gap-[16px] border-r border-t border-white/10 p-[20px] lg:h-[330px] lg:pb-[60px]"
+                    className={`flex min-w-0 flex-col gap-[16px] border-t border-white/10 p-4 sm:border-r sm:p-[20px] lg:h-[330px] lg:pb-[60px] ${
+                      idx === 0 ? "border-r" : ""
+                    } ${idx === 2 ? "col-span-2 sm:col-span-1" : ""}`}
                   >
                     <h3 className="text-[16px] font-medium leading-[1.4] text-white">
                       {col.title}
                     </h3>
-                    <ul className="flex flex-col gap-[16px]">
+                    <ul
+                      className={
+                        idx === 2
+                          ? "flex flex-row flex-wrap gap-x-6 gap-y-3 sm:flex-col sm:gap-[16px]"
+                          : "flex flex-col gap-[16px]"
+                      }
+                    >
                       {col.links.map((link) => {
                         const isExternal = link.href.startsWith("http");
                         return (
@@ -131,17 +139,17 @@ export function FooterSection() {
           </div>
 
           {/* Bottom Giant VOLUME Watermark + Email Overlay */}
-          <div className="relative flex h-[170px] items-end justify-center overflow-hidden px-4 pb-6 pt-6 sm:h-[230px] lg:h-[312px] lg:px-[20px] lg:pb-0">
+          <div className="relative flex h-[130px] items-end justify-center overflow-hidden px-4 pt-6 sm:h-[210px] lg:h-[312px] lg:px-[20px]">
             <p
               aria-hidden="true"
-              className="pointer-events-none select-none bg-gradient-to-b from-white to-transparent bg-clip-text text-center text-[20vw] font-black leading-[0.78] tracking-[-0.03em] text-transparent lg:text-[320px]"
+              className="pointer-events-none w-full select-none bg-gradient-to-b from-white to-transparent bg-clip-text text-center text-[19vw] font-black leading-[0.78] tracking-[-0.03em] text-transparent lg:text-[320px]"
             >
               {siteData.brand}
             </p>
 
             <a
               href={`mailto:${siteData.footer.email}`}
-              className="relative z-10 text-center text-[28px] font-light leading-[1.0] text-white transition-colors hover:text-[#DBF264] sm:text-[44px] lg:absolute lg:bottom-[36px] lg:left-1/2 lg:-translate-x-1/2 lg:text-[64px]"
+              className="absolute bottom-4 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap text-center text-[22px] font-light leading-[1.0] text-white transition-colors hover:text-[#DBF264] sm:bottom-6 sm:text-[40px] lg:bottom-[36px] lg:text-[64px]"
             >
               {siteData.footer.email}
             </a>

@@ -61,7 +61,7 @@ export function ServicesSection() {
                       <span className="w-[19px] shrink-0 text-[16px] font-light leading-[1.0] text-[#1A1D0C]">
                         {service.number}
                       </span>
-                      <span className="text-[28px] font-light leading-[1.0] text-[#1A1D0C] sm:text-[34px] lg:text-[40px]">
+                      <span className="text-[24px] font-light leading-[1.05] text-[#1A1D0C] sm:text-[34px] lg:whitespace-nowrap lg:text-[40px]">
                         {service.title}
                       </span>
                     </button>
@@ -81,7 +81,7 @@ export function ServicesSection() {
                       <span className="w-[19px] shrink-0 text-[16px] font-light leading-[1.0] text-[#1A1D0C] lg:w-[515px]">
                         {service.number}
                       </span>
-                      <span className="whitespace-nowrap text-[28px] font-light leading-[1.0] text-[#1A1D0C] sm:text-[34px] lg:text-[40px]">
+                      <span className="text-[24px] font-light leading-[1.05] text-[#1A1D0C] sm:text-[34px] lg:whitespace-nowrap lg:text-[40px]">
                         {service.title}
                       </span>
                     </button>
