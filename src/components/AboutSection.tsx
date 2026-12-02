@@ -67,7 +67,7 @@ export function AboutSection() {
                     key={stat.label}
                     className={`flex flex-col gap-[24px] border-t border-[rgba(26,29,12,0.2)] px-[20px] py-[28px] min-[1380px]:absolute min-[1380px]:w-[183px] min-[1380px]:pt-[40px] ${desktopPositions[idx]}`}
                   >
-                    <span className="text-[40px] font-light leading-[1.0] tracking-[-0.02em] text-[#1A1D0C] min-[1380px]:text-[54px]">
+                    <span className="font-display text-[40px] font-light leading-[1.0] tracking-[-0.02em] text-[#1A1D0C] min-[1380px]:text-[54px]">
                       {stat.value}
                     </span>
                     <span className="text-[16px] font-normal leading-[1.4] text-[rgba(26,29,12,0.6)]">
@@ -79,7 +79,7 @@ export function AboutSection() {
             </div>
 
             {/* Bottom Manifesto */}
-            <p className="max-w-[996px] text-[32px] font-light leading-[1.0] tracking-[-0.025em] text-[#1A1D0C] sm:text-[48px] min-[1380px]:absolute min-[1380px]:left-[20px] min-[1380px]:top-[1141px] min-[1380px]:text-[64px]">
+            <p className="font-display max-w-[996px] text-[32px] font-light leading-[1.05] tracking-[-0.025em] text-[#1A1D0C] sm:text-[48px] min-[1380px]:absolute min-[1380px]:left-[20px] min-[1380px]:top-[1141px] min-[1380px]:text-[64px]">
               <span>{aboutData.manifestoActive}</span>
               <span className="text-[rgba(26,29,12,0.2)]">
                 {aboutData.manifestoMuted}

@@ -39,7 +39,7 @@ export function RecentProjectSection() {
               <h2 className="text-[36px] font-light leading-[1.0] tracking-[-0.025em] text-[#1A1D0C] sm:text-[48px] lg:text-[64px]">
                 {projectsData.quoteLine1}
               </h2>
-              <p className="mt-2 text-[36px] font-light leading-[1.0] tracking-[-0.025em] text-[#1A1D0C] sm:text-[48px] lg:mt-0 lg:text-right lg:text-[64px]">
+              <p className="font-display mt-2 text-[36px] font-light leading-[1.0] tracking-[-0.025em] text-[#1A1D0C] sm:text-[48px] lg:mt-0 lg:text-right lg:text-[64px]">
                 {projectsData.quoteLine2}
               </p>
             </div>

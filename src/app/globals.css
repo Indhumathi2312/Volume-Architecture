@@ -13,7 +13,8 @@
 }
 
 @theme inline {
-  --font-sans: "Aeonik Pro", "Aeonik Pro TRIAL", var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-plex), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-dm), ui-sans-serif, system-ui, sans-serif;
   --color-olive-dark: #1a1d0c;
   --color-olive-card: #1f2211;
   --color-lime: #dbf264;
@@ -27,8 +28,15 @@ html {
 body {
   background-color: #ffffff;
   color: #1a1d0c;
-  font-family: "Aeonik Pro", "Aeonik Pro TRIAL", var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-plex), ui-sans-serif, system-ui, sans-serif;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-dm), ui-sans-serif, system-ui, sans-serif;
 }

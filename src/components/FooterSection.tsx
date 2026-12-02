@@ -142,14 +142,14 @@ export function FooterSection() {
           <div className="relative flex h-[130px] items-end justify-center overflow-hidden px-4 pt-6 sm:h-[210px] lg:h-[312px] lg:px-[20px]">
             <p
               aria-hidden="true"
-              className="pointer-events-none w-full select-none bg-gradient-to-b from-white to-transparent bg-clip-text text-center text-[19vw] font-extrabold leading-[0.78] tracking-[-0.03em] text-transparent lg:text-[320px]"
+              className="font-display pointer-events-none w-full select-none bg-gradient-to-b from-white to-transparent bg-clip-text text-center text-[19vw] font-black leading-[0.78] tracking-[-0.03em] text-transparent lg:text-[320px]"
             >
               {siteData.brand}
             </p>
 
             <a
               href={`mailto:${siteData.footer.email}`}
-              className="absolute bottom-4 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap text-center text-[22px] font-light leading-[1.0] tracking-[-0.025em] text-white transition-colors hover:text-[#DBF264] sm:bottom-6 sm:text-[40px] lg:bottom-[36px] lg:text-[64px]"
+              className="font-display absolute bottom-4 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap text-center text-[22px] font-light leading-[1.0] tracking-[-0.025em] text-white transition-colors hover:text-[#DBF264] sm:bottom-6 sm:text-[40px] lg:bottom-[36px] lg:text-[64px]"
             >
               {siteData.footer.email}
             </a>
