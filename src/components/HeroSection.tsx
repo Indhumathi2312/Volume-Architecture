@@ -37,51 +37,47 @@ export function HeroSection() {
         <div className="border-x border-white/10">
           {/* Header / Navbar */}
           <header className="border-b border-white/10 px-4 py-6 sm:px-5 lg:h-[190px]">
-            <div className="flex items-start justify-between gap-6">
-              <div className="flex items-start gap-8 lg:gap-0">
-                <a
-                  href="#hero"
-                  className="text-[28px] font-black leading-none tracking-[-0.02em] text-white sm:text-[35.17px] lg:w-[408px]"
-                >
-                  {siteData.brand}
-                </a>
+            <div className="flex items-start justify-between gap-4 md:grid md:grid-cols-[minmax(110px,408fr)_minmax(200px,491fr)_minmax(120px,399fr)_auto] md:gap-4 lg:gap-0">
+              <a
+                href="#hero"
+                className="text-[28px] font-black leading-none tracking-[-0.02em] text-white sm:text-[35.17px]"
+              >
+                {siteData.brand}
+              </a>
 
-                <div className="hidden whitespace-nowrap text-[16px] leading-[1.4] text-white/80 md:block lg:w-[471px]">
-                  {siteData.studioMeta.map((line) => (
-                    <p key={line}>{line}</p>
-                  ))}
-                </div>
+              <div className="hidden whitespace-nowrap text-[15px] leading-[1.4] text-white/80 md:block lg:text-[16px]">
+                {siteData.studioMeta.map((line) => (
+                  <p key={line}>{line}</p>
+                ))}
               </div>
 
-              <div className="hidden items-start gap-16 md:flex lg:gap-[200px]">
-                <nav aria-label="Primary navigation" className="flex flex-col gap-2 whitespace-nowrap text-[16px] leading-[1.4]">
-                  {siteData.navPrimary.map((item) => (
-                    <a
-                      key={item.label}
-                      href={item.href}
-                      className={
-                        item.active
-                          ? "font-semibold text-white transition-colors"
-                          : "font-normal text-white/80 transition-colors hover:text-white"
-                      }
-                    >
-                      {item.label}
-                    </a>
-                  ))}
-                </nav>
+              <nav aria-label="Primary navigation" className="hidden flex-col gap-2 whitespace-nowrap text-[15px] leading-[1.4] md:flex lg:text-[16px]">
+                {siteData.navPrimary.map((item) => (
+                  <a
+                    key={item.label}
+                    href={item.href}
+                    className={
+                      item.active
+                        ? "font-semibold text-white transition-colors"
+                        : "font-normal text-white/80 transition-colors hover:text-white"
+                    }
+                  >
+                    {item.label}
+                  </a>
+                ))}
+              </nav>
 
-                <nav aria-label="Secondary navigation" className="flex flex-col gap-2 whitespace-nowrap text-[16px] leading-[1.4]">
-                  {siteData.navSecondary.map((item) => (
-                    <a
-                      key={item.label}
-                      href={item.href}
-                      className="font-normal text-white/80 transition-colors hover:text-white"
-                    >
-                      {item.label}
-                    </a>
-                  ))}
-                </nav>
-              </div>
+              <nav aria-label="Secondary navigation" className="hidden flex-col gap-2 whitespace-nowrap text-[15px] leading-[1.4] md:flex lg:text-[16px]">
+                {siteData.navSecondary.map((item) => (
+                  <a
+                    key={item.label}
+                    href={item.href}
+                    className="font-normal text-white/80 transition-colors hover:text-white"
+                  >
+                    {item.label}
+                  </a>
+                ))}
+              </nav>
 
               <button
                 type="button"
@@ -125,11 +121,11 @@ export function HeroSection() {
           </header>
 
           {/* Hero Body */}
-          <div className="flex flex-col justify-between gap-12 px-4 pb-10 pt-10 sm:px-5 lg:min-h-[710px] lg:flex-row lg:items-stretch lg:gap-0 lg:px-0 lg:py-0">
+          <div className="flex flex-col justify-between gap-12 px-4 pb-10 pt-10 sm:px-5 lg:min-h-[710px] lg:flex-row lg:items-stretch lg:gap-8 lg:px-0 lg:py-0 xl:gap-0">
             {/* Left Copy & CTAs */}
-            <div className="flex flex-col justify-between gap-12 lg:w-[807px] lg:pb-[40px] lg:pl-[20px] lg:pt-[54px]">
+            <div className="flex min-w-0 flex-1 flex-col justify-between gap-12 lg:pb-[40px] lg:pl-[20px] lg:pt-[54px] xl:max-w-[807px]">
               <div className="flex flex-col gap-8 lg:gap-[48px]">
-                <h1 className="max-w-[787px] text-[40px] font-light leading-[1.0] text-white sm:text-[72px] lg:text-[107px]">
+                <h1 className="max-w-[787px] text-[40px] font-light leading-[1.0] text-white sm:text-[64px] lg:text-[78px] xl:text-[107px]">
                   {heroData.headlineLead}
                   <em className="font-light italic">{heroData.headlineItalic}</em>
                 </h1>
@@ -158,7 +154,7 @@ export function HeroSection() {
             </div>
 
             {/* Right Showcase Switcher */}
-            <div className="relative flex flex-col items-end gap-[16px] lg:w-[417px] lg:pb-[40px] lg:pr-[20px] lg:pt-[54px]">
+            <div className="relative flex flex-col items-end gap-[16px] lg:w-[360px] lg:shrink-0 lg:pb-[40px] lg:pr-[20px] lg:pt-[54px] xl:w-[417px]">
               {/* Vertical active lime rail */}
               <div
                 aria-hidden="true"

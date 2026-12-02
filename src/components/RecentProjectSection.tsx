@@ -46,9 +46,9 @@ export function RecentProjectSection() {
           </div>
 
           {/* 3-Column Showcase */}
-          <div className="mt-16 flex flex-col gap-8 lg:mt-[100px] lg:flex-row lg:items-end lg:gap-[40px]">
+          <div className="mt-16 flex flex-col gap-8 lg:mt-[100px] lg:flex-row lg:items-end lg:gap-6 xl:gap-[40px]">
             {/* 1. Floorplan Card */}
-            <div className="flex w-full flex-col lg:w-[269px]">
+            <div className="flex w-full flex-col lg:w-[240px] lg:shrink-0 xl:w-[269px]">
               <div className="inline-flex h-[38px] w-fit items-center border border-[#E8E8E7] p-[4px]">
                 {projectsData.floorTabs.map((tab) => {
                   const isTabActive = activeFloor === tab.id;
@@ -84,11 +84,11 @@ export function RecentProjectSection() {
             </div>
 
             {/* 2. Specs Table */}
-            <div className="flex w-full flex-col lg:w-[409px]">
+            <div className="flex w-full flex-col lg:min-w-0 lg:flex-1 xl:max-w-[409px]">
               {project.specs.map((row) => (
                 <div
                   key={row.label}
-                  className="flex h-[64px] items-center justify-between gap-4 border-b border-[rgba(26,29,12,0.1)] text-[16px] font-normal leading-[1.4] lg:h-[70px]"
+                  className="flex h-[64px] items-center justify-between gap-4 border-b border-[rgba(26,29,12,0.1)] text-[15px] font-normal leading-[1.4] lg:h-[70px] xl:text-[16px]"
                 >
                   <span className="text-[rgba(26,29,12,0.6)]">{row.label}</span>
                   <span className="text-right text-[#1A1D0C]">{row.value}</span>
@@ -97,7 +97,7 @@ export function RecentProjectSection() {
             </div>
 
             {/* 3. Main Image Gallery + Vertical Indicator Bars */}
-            <div className="relative h-[320px] w-full overflow-hidden border border-[rgba(26,29,12,0.08)] lg:h-[420px] lg:w-[602px]">
+            <div className="relative h-[320px] w-full overflow-hidden border border-[rgba(26,29,12,0.08)] lg:h-[420px] lg:flex-[1.35] xl:w-[602px] xl:flex-none">
               <Image
                 src={project.galleryImages[slideIndex] ?? project.galleryImages[0]}
                 alt={`${project.name} architectural view ${slideIndex + 1}`}

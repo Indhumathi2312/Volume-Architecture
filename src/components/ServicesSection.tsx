@@ -56,7 +56,7 @@ export function ServicesSection() {
                       key={service.number}
                       type="button"
                       onClick={() => setActiveNumber(service.number)}
-                      className="group flex w-full cursor-pointer items-baseline gap-[16px] text-left opacity-30 transition-opacity hover:opacity-75 lg:pl-[480px]"
+                      className="group flex w-full cursor-pointer items-baseline gap-[16px] text-left opacity-30 transition-opacity hover:opacity-75 lg:pl-[340px] xl:pl-[480px]"
                     >
                       <span className="w-[19px] shrink-0 text-[16px] font-light leading-[1.0] text-[#1A1D0C]">
                         {service.number}
@@ -78,7 +78,7 @@ export function ServicesSection() {
                       onClick={() => setActiveNumber(service.number)}
                       className="flex w-full cursor-pointer items-baseline gap-[16px] text-left lg:gap-0"
                     >
-                      <span className="w-[19px] shrink-0 text-[16px] font-light leading-[1.0] text-[#1A1D0C] lg:w-[515px]">
+                      <span className="w-[19px] shrink-0 text-[16px] font-light leading-[1.0] text-[#1A1D0C] lg:w-[375px] xl:w-[515px]">
                         {service.number}
                       </span>
                       <span className="text-[24px] font-light leading-[1.05] text-[#1A1D0C] sm:text-[34px] lg:whitespace-nowrap lg:text-[40px]">
@@ -88,7 +88,7 @@ export function ServicesSection() {
 
                     <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-center">
                       {/* 3 Service Image Gallery */}
-                      <div className="grid grid-cols-1 gap-[20px] sm:grid-cols-3 lg:w-[856px]">
+                      <div className="grid grid-cols-1 gap-[20px] sm:grid-cols-3 lg:flex-1 xl:max-w-[856px]">
                         {service.galleryImages.map((imgSrc, idx) => (
                           <div
                             key={`${service.number}-img-${idx}`}
@@ -106,7 +106,7 @@ export function ServicesSection() {
                       </div>
 
                       {/* Right Arrow & Description */}
-                      <div className="flex flex-col justify-between gap-8 lg:h-[262px] lg:w-[306px] lg:items-end lg:text-right">
+                      <div className="flex flex-col justify-between gap-8 lg:h-[262px] lg:w-[240px] lg:shrink-0 lg:items-end lg:text-right xl:w-[306px]">
                         <a
                           href="#recent-project"
                           aria-label={`Explore ${service.title} works`}

@@ -53,7 +53,7 @@ export function FooterSection() {
             {/* Navigation Columns + Newsletter Card */}
             <div className="flex flex-col border-b border-white/10 lg:flex-row lg:items-stretch">
               {/* 3 Navigation Columns */}
-              <div className="grid flex-1 grid-cols-2 sm:grid-cols-3 lg:w-[869px]">
+              <div className="grid flex-1 grid-cols-2 sm:grid-cols-3 xl:max-w-[869px]">
                 {siteData.footer.columns.map((col, idx) => (
                   <div
                     key={col.title}
@@ -92,7 +92,7 @@ export function FooterSection() {
               </div>
 
               {/* White Newsletter Card */}
-              <div className="flex flex-col justify-between gap-8 bg-white p-[24px] text-[#1A1D0C] sm:p-[30px] lg:h-[331px] lg:w-[533px] lg:gap-0">
+              <div className="flex flex-col justify-between gap-8 bg-white p-[24px] text-[#1A1D0C] sm:p-[30px] lg:h-[331px] lg:w-[420px] lg:shrink-0 lg:gap-0 xl:w-[533px]">
                 <div className="flex flex-col gap-[24px]">
                   <h3 className="text-[32px] font-light leading-[1.0] text-[#1A1D0C] lg:text-[40px]">
                     {siteData.footer.newsletter.title}
