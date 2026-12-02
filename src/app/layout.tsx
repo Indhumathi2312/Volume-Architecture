@@ -22,8 +22,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} h-full antialiased`}>
-      <body className="min-h-full bg-white text-[#1A1D0C] selection:bg-[#DBF264] selection:text-[#1A1D0C]">
+    <html lang="en" suppressHydrationWarning className={`${inter.variable} h-full antialiased`}>
+      <body
+        suppressHydrationWarning
+        className="min-h-full bg-white text-[#1A1D0C] selection:bg-[#DBF264] selection:text-[#1A1D0C]"
+      >
         {children}
       </body>
     </html>
