@@ -32,7 +32,7 @@ export function CoreValuesSection() {
                 <em className="italic">{coreValuesData.eyebrowItalic}</em>
               </p>
 
-              <h2 className="max-w-[554px] text-[36px] font-light leading-[1.0] text-white sm:text-[48px] lg:text-[64px]">
+              <h2 className="max-w-[554px] text-[36px] font-light leading-[1.0] tracking-[-0.025em] text-white sm:text-[48px] lg:text-[64px]">
                 {coreValuesData.headline}
               </h2>
             </div>

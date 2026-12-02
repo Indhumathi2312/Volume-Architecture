@@ -35,7 +35,7 @@ export function ServicesSection() {
           <div className="relative z-10 flex flex-col gap-16 lg:gap-[100px]">
             {/* Header Row */}
             <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-start">
-              <h2 className="max-w-[500px] text-[36px] font-light leading-[1.0] text-[#1A1D0C] sm:text-[48px] lg:text-[64px]">
+              <h2 className="max-w-[500px] text-[36px] font-light leading-[1.0] tracking-[-0.025em] text-[#1A1D0C] sm:text-[48px] lg:text-[64px]">
                 {servicesData.headline}
               </h2>
 

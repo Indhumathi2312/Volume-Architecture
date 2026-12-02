@@ -94,7 +94,7 @@ export function FooterSection() {
               {/* White Newsletter Card */}
               <div className="flex flex-col justify-between gap-8 bg-white p-[24px] text-[#1A1D0C] sm:p-[30px] lg:h-[331px] lg:w-[420px] lg:shrink-0 lg:gap-0 xl:w-[533px]">
                 <div className="flex flex-col gap-[24px]">
-                  <h3 className="text-[32px] font-light leading-[1.0] text-[#1A1D0C] lg:text-[40px]">
+                  <h3 className="text-[32px] font-light leading-[1.0] tracking-[-0.02em] text-[#1A1D0C] lg:text-[40px]">
                     {siteData.footer.newsletter.title}
                   </h3>
                   <p className="max-w-[436px] text-[16px] font-normal leading-[1.4] text-[rgba(26,29,12,0.6)]">
@@ -142,14 +142,14 @@ export function FooterSection() {
           <div className="relative flex h-[130px] items-end justify-center overflow-hidden px-4 pt-6 sm:h-[210px] lg:h-[312px] lg:px-[20px]">
             <p
               aria-hidden="true"
-              className="pointer-events-none w-full select-none bg-gradient-to-b from-white to-transparent bg-clip-text text-center text-[19vw] font-black leading-[0.78] tracking-[-0.03em] text-transparent lg:text-[320px]"
+              className="pointer-events-none w-full select-none bg-gradient-to-b from-white to-transparent bg-clip-text text-center text-[19vw] font-extrabold leading-[0.78] tracking-[-0.03em] text-transparent lg:text-[320px]"
             >
               {siteData.brand}
             </p>
 
             <a
               href={`mailto:${siteData.footer.email}`}
-              className="absolute bottom-4 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap text-center text-[22px] font-light leading-[1.0] text-white transition-colors hover:text-[#DBF264] sm:bottom-6 sm:text-[40px] lg:bottom-[36px] lg:text-[64px]"
+              className="absolute bottom-4 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap text-center text-[22px] font-light leading-[1.0] tracking-[-0.025em] text-white transition-colors hover:text-[#DBF264] sm:bottom-6 sm:text-[40px] lg:bottom-[36px] lg:text-[64px]"
             >
               {siteData.footer.email}
             </a>

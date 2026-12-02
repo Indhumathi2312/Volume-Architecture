@@ -29,7 +29,7 @@ export function CtaSection() {
 
           {/* Centered CTA Content */}
           <div className="relative z-10 mx-auto flex max-w-[1140px] flex-col items-center text-center lg:pt-[140px]">
-            <h2 className="text-[40px] font-light leading-[1.0] text-[#1A1D0C] sm:text-[72px] lg:text-[107px]">
+            <h2 className="text-[40px] font-light leading-[1.0] tracking-[-0.03em] text-[#1A1D0C] sm:text-[72px] lg:text-[107px]">
               {siteData.cta.headline}
             </h2>
 

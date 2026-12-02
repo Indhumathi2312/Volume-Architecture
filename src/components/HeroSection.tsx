@@ -40,7 +40,7 @@ export function HeroSection() {
             <div className="flex items-start justify-between gap-4 md:grid md:grid-cols-[minmax(110px,408fr)_minmax(200px,491fr)_minmax(120px,399fr)_auto] md:gap-4 lg:gap-0">
               <a
                 href="#hero"
-                className="text-[28px] font-black leading-none tracking-[-0.02em] text-white sm:text-[35.17px]"
+                className="text-[28px] font-extrabold leading-none tracking-[-0.02em] text-white sm:text-[35.17px]"
               >
                 {siteData.brand}
               </a>
@@ -125,7 +125,7 @@ export function HeroSection() {
             {/* Left Copy & CTAs */}
             <div className="flex min-w-0 flex-1 flex-col justify-between gap-12 lg:pb-[40px] lg:pl-[20px] lg:pt-[54px] xl:max-w-[807px]">
               <div className="flex flex-col gap-8 lg:gap-[48px]">
-                <h1 className="max-w-[787px] text-[40px] font-light leading-[1.0] text-white sm:text-[64px] lg:text-[78px] xl:text-[107px]">
+                <h1 className="max-w-[787px] text-[40px] font-light leading-[1.0] tracking-[-0.03em] text-white sm:text-[64px] lg:text-[78px] xl:text-[107px]">
                   {heroData.headlineLead}
                   <em className="font-light italic">{heroData.headlineItalic}</em>
                 </h1>
